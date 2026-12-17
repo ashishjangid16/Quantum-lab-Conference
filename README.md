@@ -72,3 +72,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 
 hi!
+
+
+added new content in Readme file.
+
+Hello from Vadodaras
